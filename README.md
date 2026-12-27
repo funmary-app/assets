@@ -110,7 +110,7 @@ https://raw.githubusercontent.com/funmary-app/assets/main/current/icon/svg/icon-
 ## ライセンス
 
 - 画像 (`current/`、`archives/`、`extras/`): [LICENSE-ASSETS](LICENSE-ASSETS)
-- それ以外 (`scripts/` などのコードと設定): BSD 3-Clause License ([LICENSE-BSD-3-CLAUSE](LICENSE-BSD-3-CLAUSE)) と Apache License, Version 2.0 ([LICENSE-APACHE-2.0](LICENSE-APACHE-2.0)) のデュアルライセンス (SPDX の式では `BSD-3-Clause OR Apache-2.0`)
+- それ以外 (`scripts/` などのコードと設定): BSD 3-Clause License ([LICENSE-BSD-3-CLAUSE](LICENSE-BSD-3-CLAUSE)) と Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE)) のデュアルライセンス (SPDX の式では `BSD-3-Clause OR Apache-2.0`)
 
 ## クレジット
 
